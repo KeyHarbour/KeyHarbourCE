@@ -17,7 +17,7 @@ gem "solid_cable"
 gem "bootsnap", require: false
 gem "kamal", require: false
 gem "thruster", require: false
-gem "image_processing", "~> 2.2"
+gem "image_processing", "~> 2.3"
 gem "ruby-vips", "~> 2.0"
 group :development, :test do
   gem 'debug', platforms: %i[ mri windows ], require: 'debug/prelude'
