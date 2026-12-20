@@ -1,3 +1,14 @@
+## v2.3.1 (2026-12-20)
+
+### Bug Fixes
+* Typo in license (19da936)
+
+### Maintenance
+* update some gems (f915987)
+* Adding coverage [skip ci] (ab78b40)
+
+---
+
 ## v2.3.0 (2026-11-26)
 
 ### Features
