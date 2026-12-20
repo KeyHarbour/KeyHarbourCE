@@ -240,12 +240,11 @@ docker compose exec web bundle exec rspec
 
 KeyHarbourCE is an Source Available project distributed under the terms of the **Business Source License 1.1 (BSL 1.1)**.
 
-* You are fully permitted to use the source code for development, testing, and non-commercial purposes.
-* Commercial production use is restricted subject to the clear provisions detailed in the `LICENSE` file.
-* The source code automatically converts to a standard open-source license Apache License, Version 2.0 after a specified time frame.
+* You are permitted to use the source code for development, testing, non-commercial purposes, **and internal production use**.
+* Offering KeyHarbourCE as a **commercial SaaS or hosted service** is restricted, subject to the exact provisions and *Additional Use Grant* detailed in the `LICENSE` file.
+* The source code automatically converts to the **Apache License, Version 2.0** after the *Change Date* specified in the `LICENSE` file.
 
 Please read the full [LICENSE](LICENSE) file for comprehensive usage terms.
 
 ---
 © 2025-2026 KeyHarbour Communauty Edition — Maintained by Ikigai Lab Inc.
-
